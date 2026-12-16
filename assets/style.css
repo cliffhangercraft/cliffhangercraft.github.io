@@ -48,7 +48,7 @@ a:hover { color: var(--gold-soft); border-color: var(--gold-soft); }
 }
 .brand { display: flex; align-items: center; gap: 12px; border: 0; color: var(--text); }
 .brand:hover { color: var(--gold-soft); }
-.brand img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 0 0 1px var(--line), 0 0 18px rgba(242, 184, 75, 0.25); }
+.brand img { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 1px var(--line), 0 0 18px rgba(242, 184, 75, 0.25); }
 .brand span { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; letter-spacing: .02em; }
 .topbar nav { display: flex; gap: 22px; }
 .topbar nav a { border: 0; color: var(--muted); font-size: .92rem; letter-spacing: .03em; }
@@ -61,7 +61,7 @@ a:hover { color: var(--gold-soft); border-color: var(--gold-soft); }
   display: grid; place-items: center;
   text-align: center;
   padding: 80px 20px 120px;
-  background: url("banner.jpg") center 60% / cover no-repeat;
+  background: url("banner.jpg") 70% 30% / cover no-repeat;
   isolation: isolate;
 }
 .hero::before {
@@ -71,7 +71,7 @@ a:hover { color: var(--gold-soft); border-color: var(--gold-soft); }
 }
 .hero-logo {
   width: clamp(110px, 16vw, 160px); height: auto;
-  border-radius: 28px;
+  border-radius: 50%;
   box-shadow: 0 0 0 1px rgba(242, 184, 75, 0.4), 0 10px 60px rgba(242, 184, 75, 0.35);
   margin-bottom: 26px;
 }
@@ -112,7 +112,7 @@ a:hover { color: var(--gold-soft); border-color: var(--gold-soft); }
   position: relative;
   padding: 72px 20px 56px;
   text-align: center;
-  background: url("banner.jpg") center 45% / cover no-repeat;
+  background: url("banner.jpg") 60% 8% / cover no-repeat;
   isolation: isolate;
 }
 .page-head::before {
